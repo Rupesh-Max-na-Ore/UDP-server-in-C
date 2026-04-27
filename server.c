@@ -72,3 +72,5 @@ int main() {
     close(sockfd); // close the socket before exiting
     return 0; // return success status
 }
+
+// use nc -u <server_ip> <port> to send udp messages to the server and see the responses in the terminal where the server is running
